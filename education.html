@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>DSCS Finance Academy — Investment Banking, Accounting & Modeling Courses</title>
+<meta name="description" content="Career-launching courses in investment banking, accounting (GAAP/IFRS) and financial modeling. Live cohorts, expert mentors, placement support.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .feat-strip{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:20px;
+    padding:36px;border-radius:var(--r-lg);
+    background:var(--glass);backdrop-filter:blur(16px);
+    border:1px solid var(--glass-border);
+  }
+  .feat-strip > div{display:flex;align-items:center;gap:14px}
+  .feat-strip i{
+    width:44px;height:44px;border-radius:11px;
+    background:rgba(179,136,235,.15);color:var(--lavender);
+    display:grid;place-items:center;font-size:1.1rem;flex-shrink:0;
+  }
+  .feat-strip strong{display:block;color:#fff;font-size:.95rem}
+  .feat-strip span{font-size:.8rem;color:var(--muted)}
+  .curr-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .module{
+    padding:26px 28px;background:var(--glass);
+    backdrop-filter:blur(14px);border:1px solid var(--glass-border);
+    border-radius:var(--r-md);
+    display:flex;gap:18px;align-items:flex-start;
+    transition:all .3s var(--ease);
+  }
+  .module:hover{transform:translateY(-4px);border-color:var(--line-3)}
+  .module .n{
+    width:44px;height:44px;border-radius:50%;flex-shrink:0;
+    background:var(--grad-brand);color:#fff;font-weight:800;
+    display:grid;place-items:center;
+  }
+  .module h4{font-size:1rem;margin-bottom:4px}
+  .module p{font-size:.88rem;margin-bottom:8px}
+  .module span{font-size:.78rem;color:var(--muted)}
+  .companies-grid{display:grid;grid-template-columns:repeat(8,1fr);gap:14px;align-items:center}
+  .company{
+    aspect-ratio:1.4/1;
+    background:var(--glass);backdrop-filter:blur(12px);
+    border:1px solid var(--glass-border);border-radius:var(--r-sm);
+    display:grid;place-items:center;color:var(--text-2);
+    font-weight:700;font-size:.85rem;text-align:center;padding:8px;
+    transition:all .3s var(--ease);
+  }
+  .company:hover{background:var(--glass-2);border-color:var(--lavender);color:#fff;transform:translateY(-3px)}
+  @media(max-width:980px){.feat-strip{grid-template-columns:repeat(2,1fr)}.curr-grid{grid-template-columns:1fr}.companies-grid{grid-template-columns:repeat(4,1fr)}}
+  @media(max-width:560px){.feat-strip{grid-template-columns:1fr}.companies-grid{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body data-page="education">
+
+<div id="nav-mount"></div>
+
+<section class="page-hero">
+  <div class="hero-bg"><div class="hero-orb o1"></div><div class="hero-orb o2"></div></div>
+  <div class="container page-hero-inner">
+    <nav class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <a href="services.html">Services</a> <i class="fa-solid fa-chevron-right"></i> <span>Finance Academy</span></nav>
+    <span class="badge badge-brand"><span class="badge-dot"></span> Division 03 · Finance Academy</span>
+    <h1 class="display">Launch your career in<br/><span class="gradient-text">finance & banking.</span></h1>
+    <p class="lead">Live, instructor-led programs built with hiring partners — for new graduates, career switchers and finance professionals who want to level up.</p>
+    <div class="hero-cta" style="margin-bottom:0">
+      <a href="#courses" class="btn btn-primary"><i class="fa-solid fa-bookmark"></i> Browse Courses</a>
+      <a href="contact.html" class="btn btn-ghost">Talk to a Counsellor <i class="fa-solid fa-comments"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="metrics">
+  <div class="container">
+    <div class="metrics-grid">
+      <div class="metric reveal"><div class="metric-num"><span data-count="100" data-suffix="+">0</span></div><div class="metric-lbl">Students Trained</div></div>
+      <div class="metric reveal delay-1"><div class="metric-num"><span data-count="96" data-suffix="%">0</span></div><div class="metric-lbl">Placement Rate</div></div>
+      <div class="metric reveal delay-2"><div class="metric-num"><span data-count="4.5" data-suffix=" LPA" data-prefix="₹">0</span></div><div class="metric-lbl">Avg Package</div></div>
+      <div class="metric reveal delay-3"><div class="metric-num"><span data-count="10" data-suffix="+">0</span></div><div class="metric-lbl">Hiring Partners</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="feat-strip reveal">
+      <div><i class="fa-solid fa-video"></i><div><strong>Live Cohorts</strong><span>Real-time online classes</span></div></div>
+      <div><i class="fa-solid fa-user-graduate"></i><div><strong>Expert Mentors</strong><span>From IB & Big-4</span></div></div>
+      <div><i class="fa-solid fa-briefcase"></i><div><strong>Placement Support</strong><span>Until you're hired</span></div></div>
+      <div><i class="fa-solid fa-certificate"></i><div><strong>Industry Certificate</strong><span>Recognised by partners</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="courses">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="badge badge-blue"><span class="badge-dot"></span> Programs</span>
+      <h2>Choose your <span class="gradient-text">launchpad.</span></h2>
+      <p class="lead">Programs are designed in collaboration with our hiring partners — every module maps to a skill employers actually pay for.</p>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card reveal">
+        <div class="course-banner course-banner-1"><span class="course-tag">Most Popular</span><i class="fa-solid fa-chart-pie"></i></div>
+        <div class="course-body">
+          <h3>Investment Banking Bootcamp</h3>
+          <p>Master modeling, DCF, LBO, M&A, comparables and pitch books. Real deal case studies.</p>
+          <div class="course-meta"><span><i class="fa-solid fa-clock"></i>12 weeks</span><span><i class="fa-solid fa-signal"></i>Beginner → Pro</span><span><i class="fa-solid fa-certificate"></i>Certified</span></div>
+          <div class="course-foot"><div class="course-price"><small>Starting at</small>₹74,999</div><button class="btn btn-outline btn-sm" onclick="window.location='contact.html?course=Investment Banking Bootcamp'">Enroll</button></div>
+        </div>
+      </div>
+      <div class="course-card reveal delay-1">
+        <div class="course-banner course-banner-2"><span class="course-tag">New Batch</span><i class="fa-solid fa-file-invoice-dollar"></i></div>
+        <div class="course-body">
+          <h3>Professional Accounting (GAAP / IFRS)</h3>
+          <p>Complete US & IFRS framework, financial statements, audit prep and software training.</p>
+          <div class="course-meta"><span><i class="fa-solid fa-clock"></i>10 weeks</span><span><i class="fa-solid fa-signal"></i>Beginner</span><span><i class="fa-solid fa-briefcase"></i>Placement</span></div>
+          <div class="course-foot"><div class="course-price"><small>Starting at</small>₹54,999</div><button class="btn btn-outline btn-sm" onclick="window.location='contact.html?course=Professional Accounting'">Enroll</button></div>
+        </div>
+      </div>
+      <div class="course-card reveal delay-2">
+        <div class="course-banner course-banner-3"><span class="course-tag">Live Cohort</span><i class="fa-solid fa-magnifying-glass-dollar"></i></div>
+        <div class="course-body">
+          <h3>Financial Modeling & Valuation</h3>
+          <p>Investment-grade Excel models — three-statement, scenarios, equity research.</p>
+          <div class="course-meta"><span><i class="fa-solid fa-clock"></i>8 weeks</span><span><i class="fa-solid fa-signal"></i>Intermediate</span><span><i class="fa-solid fa-laptop"></i>Live</span></div>
+          <div class="course-foot"><div class="course-price"><small>Starting at</small>₹44,999</div><button class="btn btn-outline btn-sm" onclick="window.location='contact.html?course=Financial Modeling'">Enroll</button></div>
+        </div>
+      </div>
+      <div class="course-card reveal">
+        <div class="course-banner course-banner-4"><span class="course-tag">Career Boost</span><i class="fa-solid fa-user-graduate"></i></div>
+        <div class="course-body">
+          <h3>Graduate Career Accelerator</h3>
+          <p>Resume rebuild, LinkedIn, mock interviews, technical prep + direct placement.</p>
+          <div class="course-meta"><span><i class="fa-solid fa-clock"></i>6 weeks</span><span><i class="fa-solid fa-signal"></i>All Levels</span><span><i class="fa-solid fa-handshake"></i>Job Help</span></div>
+          <div class="course-foot"><div class="course-price"><small>Starting at</small>₹29,999</div><button class="btn btn-outline btn-sm" onclick="window.location='contact.html?course=Graduate Career Accelerator'">Enroll</button></div>
+        </div>
+      </div>
+      <div class="course-card reveal delay-1">
+        <div class="course-banner course-banner-5"><span class="course-tag">Weekend</span><i class="fa-solid fa-chart-line"></i></div>
+        <div class="course-body">
+          <h3>Equity Research Masterclass</h3>
+          <p>Write a sell-side initiation report from scratch — sector analysis to target price.</p>
+          <div class="course-meta"><span><i class="fa-solid fa-clock"></i>6 weeks</span><span><i class="fa-solid fa-signal"></i>Intermediate</span><span><i class="fa-solid fa-laptop"></i>Weekends</span></div>
+          <div class="course-foot"><div class="course-price"><small>Starting at</small>₹34,999</div><button class="btn btn-outline btn-sm" onclick="window.location='contact.html?course=Equity Research'">Enroll</button></div>
+        </div>
+      </div>
+      <div class="course-card reveal delay-2">
+        <div class="course-banner course-banner-6"><span class="course-tag">Software</span><i class="fa-solid fa-microchip"></i></div>
+        <div class="course-body">
+          <h3>Accounting Software Mastery</h3>
+          <p>Hands-on training in QuickBooks, Xero and Sage — recommended for SMB accountants.</p>
+          <div class="course-meta"><span><i class="fa-solid fa-clock"></i>4 weeks</span><span><i class="fa-solid fa-signal"></i>Beginner</span><span><i class="fa-solid fa-certificate"></i>Certified</span></div>
+          <div class="course-foot"><div class="course-price"><small>Starting at</small>₹19,999</div><button class="btn btn-outline btn-sm" onclick="window.location='contact.html?course=Accounting Software Mastery'">Enroll</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="badge badge-brand"><span class="badge-dot"></span> Inside the Bootcamp</span>
+      <h2>What you'll learn in the <span class="gradient-text">IB Bootcamp.</span></h2>
+      <p class="lead">A peek at our flagship program — every module is taught live by working investment bankers.</p>
+    </div>
+    <div class="curr-grid">
+      <div class="module reveal"><div class="n">1</div><div><h4>Foundations of Finance</h4><p>Accounting refresh, financial statements, ratios and analysis fundamentals.</p><span>Week 1-2</span></div></div>
+      <div class="module reveal delay-1"><div class="n">2</div><div><h4>Excel & Modelling Basics</h4><p>Keyboard shortcuts, formatting standards, formula architecture and best practices.</p><span>Week 2-3</span></div></div>
+      <div class="module reveal"><div class="n">3</div><div><h4>Three-Statement Modelling</h4><p>Build a fully linked IS, BS, CFS forecast model — from blank workbook to integrated.</p><span>Week 3-5</span></div></div>
+      <div class="module reveal delay-1"><div class="n">4</div><div><h4>DCF Valuation</h4><p>WACC, terminal value, sensitivity tables, scenario analysis — investment-grade.</p><span>Week 5-7</span></div></div>
+      <div class="module reveal"><div class="n">5</div><div><h4>Comparables & Precedents</h4><p>Trading and transaction comps, football field charts, multiples interpretation.</p><span>Week 7-8</span></div></div>
+      <div class="module reveal delay-1"><div class="n">6</div><div><h4>LBO Modelling</h4><p>Sources & uses, debt schedules, IRR analysis, exit multiples — full LBO walk-through.</p><span>Week 8-10</span></div></div>
+      <div class="module reveal"><div class="n">7</div><div><h4>M&A & Pitch Books</h4><p>Accretion/dilution analysis, synergies, pitch book design and storytelling.</p><span>Week 10-11</span></div></div>
+      <div class="module reveal delay-1"><div class="n">8</div><div><h4>Interview & Placement</h4><p>Technical prep, behavioural drills, mock interviews and direct intros to hiring partners.</p><span>Week 11-12</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="placements">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="badge badge-gold"><span class="badge-dot"></span> Success Stories</span>
+      <h2>Where our students <span class="gradient-warm">are placed.</span></h2>
+      <p class="lead">Real graduates. Real packages. Real career transformations.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi reveal"><span class="testi-quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>Zero modeling experience to IB Analyst in 12 weeks. The mentorship was hands-on — I built three full models before placement.</p><div class="testi-author"><div class="avatar">PR</div><div><strong>Priya Rajan</strong><span>IB Analyst, Mumbai</span></div><span class="package">₹6.5 LPA</span></div></div>
+      <div class="testi reveal delay-1"><span class="testi-quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>The financial modeling course gave me the exact toolkit. I now run end-to-end valuations on the equity research desk.</p><div class="testi-author"><div class="avatar">AK</div><div><strong>Arjun Krishnan</strong><span>Equity Research Associate</span></div><span class="package">₹5.5 LPA</span></div></div>
+      <div class="testi reveal delay-2"><span class="testi-quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>B.Com fresher → Big-4 audit firm. DSCS literally changed my career path. The GAAP program + placement was unmatched.</p><div class="testi-author"><div class="avatar">SM</div><div><strong>Sneha Menon</strong><span>Audit Associate, Big-4</span></div><span class="package">₹5 LPA</span></div></div>
+      <div class="testi reveal"><span class="testi-quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>Switched from a software job into FP&A. The Career Accelerator was 6 weeks of intense, very-worth-it transformation.</p><div class="testi-author"><div class="avatar">VS</div><div><strong>Vikram Singh</strong><span>FP&A Analyst, SaaS</span></div><span class="package">₹6 LPA</span></div></div>
+      <div class="testi reveal delay-1"><span class="testi-quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>I work for a UK firm now, fully remote, after the UK Accounting program. The faculty knew exactly what employers want.</p><div class="testi-author"><div class="avatar">RM</div><div><strong>Riya Mehta</strong><span>UK Accountant (Remote)</span></div><span class="package">₹5 LPA</span></div></div>
+      <div class="testi reveal delay-2"><span class="testi-quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>Equity Research masterclass was the missing piece. I published my first sell-side report in week 4 of joining work.</p><div class="testi-author"><div class="avatar">KT</div><div><strong>Karan Tiwari</strong><span>ER Associate, Mid-Cap</span></div><span class="package">₹5.5 LPA</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="badge badge-blue"><span class="badge-dot"></span> Hiring Partners</span>
+      <h2>Our graduates work at <span class="gradient-text">firms that matter.</span></h2>
+    </div>
+    <div class="companies-grid">
+      <div class="company reveal">Big-4 Audit</div>
+      <div class="company reveal">Boutique IB</div>
+      <div class="company reveal">JM Financial</div>
+      <div class="company reveal">Edelweiss</div>
+      <div class="company reveal">Motilal Oswal</div>
+      <div class="company reveal">ICICI Securities</div>
+      <div class="company reveal">Avendus</div>
+      <div class="company reveal">Spark Capital</div>
+      <div class="company reveal delay-1">EY</div>
+      <div class="company reveal delay-1">KPMG</div>
+      <div class="company reveal delay-1">Deloitte</div>
+      <div class="company reveal delay-1">PwC</div>
+      <div class="company reveal delay-1">Grant Thornton</div>
+      <div class="company reveal delay-1">BDO</div>
+      <div class="company reveal delay-1">RSM</div>
+      <div class="company reveal delay-1">Crowe</div>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="cta-band reveal">
+    <div class="cta-band-inner">
+      <span class="badge badge-gold" style="margin-bottom:18px"><span class="badge-dot"></span> Start Today</span>
+      <h2>Ready to launch your <span class="serif gradient-warm">finance career?</span></h2>
+      <p class="lead" style="margin-inline:auto">Book a free 1-on-1 counselling call. We'll help you pick the right course and answer every question.</p>
+      <div class="hero-cta" style="margin-bottom:0;margin-top:32px">
+        <a href="contact.html" class="btn btn-gold btn-lg"><i class="fa-solid fa-phone"></i> Book Free Counselling</a>
+        <a href="https://wa.me/916381578274" class="btn btn-ghost btn-lg" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="footer-mount"></div>
+<div id="fab-mount"></div>
+<script src="script.js"></script>
+</body>
+</html>

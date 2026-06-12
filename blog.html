@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Insights & Blog — DSCS | Accounting, Recruitment & Finance Education</title>
+<meta name="description" content="Practitioner briefings, deep-dives and career guidance from DSCS — CPAs, recruiters and educators write here.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .featured{
+    display:grid;grid-template-columns:1.3fr 1fr;gap:36px;
+    padding:38px;background:var(--glass);
+    backdrop-filter:blur(18px);border:1px solid var(--glass-border);
+    border-radius:var(--r-xl);margin-bottom:60px;
+    align-items:center;transition:all .4s var(--ease);
+  }
+  .featured:hover{border-color:var(--line-3);box-shadow:var(--shadow-lg)}
+  .featured-img{
+    aspect-ratio:16/10;border-radius:var(--r-lg);
+    background:linear-gradient(135deg,#1E4FBF,#B388EB);
+    display:grid;place-items:center;font-size:5rem;color:#fff;position:relative;overflow:hidden;
+  }
+  .featured-img::before{content:'';position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,rgba(255,255,255,.25),transparent 50%)}
+  .featured-tag{
+    display:inline-block;padding:6px 14px;border-radius:var(--r-full);
+    background:rgba(232,201,122,.15);color:var(--gold-light);
+    border:1px solid rgba(232,201,122,.3);font-size:.74rem;font-weight:700;
+    letter-spacing:.08em;text-transform:uppercase;margin-bottom:16px;
+  }
+  .featured h2{font-size:clamp(1.6rem,2.5vw,2.2rem);margin-bottom:14px}
+  .featured-meta{display:flex;gap:18px;margin-top:20px;font-size:.84rem;color:var(--muted)}
+  .featured-meta span{display:flex;align-items:center;gap:6px}
+  .filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:36px;justify-content:center}
+  .filter-chip{
+    padding:8px 16px;background:transparent;
+    border:1px solid var(--line-2);border-radius:var(--r-full);
+    color:var(--text-2);font-size:.84rem;font-weight:600;cursor:pointer;
+    transition:all .25s var(--ease);
+  }
+  .filter-chip:hover{background:var(--glass-2);color:#fff}
+  .filter-chip.active{background:var(--grad-brand);color:#fff;border-color:transparent}
+  .nl-block{
+    padding:50px;background:linear-gradient(135deg,var(--purple-deep),var(--navy-2));
+    border-radius:var(--r-xl);text-align:center;margin-top:60px;
+    position:relative;overflow:hidden;
+  }
+  .nl-block::before{content:'';position:absolute;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(179,136,235,.3),transparent 70%);top:-150px;right:-150px}
+  .nl-block::after{content:'';position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(79,142,255,.3),transparent 70%);bottom:-150px;left:-150px}
+  .nl-block > *{position:relative}
+  .nl-block h2{margin-bottom:14px}
+  .nl-form{display:flex;gap:10px;max-width:480px;margin:30px auto 0;background:var(--glass);border:1px solid var(--line-2);border-radius:var(--r-full);padding:6px}
+  .nl-form input{flex:1;background:transparent;border:0;outline:none;color:#fff;padding:10px 16px;font-size:.95rem}
+  .nl-form button{background:var(--grad-brand);color:#fff;padding:10px 22px;border-radius:var(--r-full);font-weight:600;cursor:pointer;border:0;font-size:.9rem}
+  @media(max-width:980px){.featured{grid-template-columns:1fr}.featured-img{aspect-ratio:16/9}}
+</style>
+</head>
+<body data-page="blog">
+
+<div id="nav-mount"></div>
+
+<section class="page-hero">
+  <div class="hero-bg"><div class="hero-orb o1"></div><div class="hero-orb o2"></div></div>
+  <div class="container page-hero-inner">
+    <nav class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>Insights</span></nav>
+    <span class="badge badge-brand"><span class="badge-dot"></span> The DSCS Journal</span>
+    <h1 class="display">Insights from the<br/><span class="gradient-text">DSCS desk.</span></h1>
+    <p class="lead">Practitioner briefings on accounting, finance recruitment trends and career guidance — written by CPAs, recruiters and educators on our team.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="featured reveal">
+      <div class="featured-img"><i class="fa-solid fa-chart-line"></i></div>
+      <div>
+        <span class="featured-tag">Featured · Accounting</span>
+        <h2>What changed in US GAAP for 2026 — and what it means for your offshore team</h2>
+        <p>A practical walkthrough of the latest FASB updates on lease accounting (ASC 842), revenue recognition fine-tuning, and crypto holdings disclosure. We break down each update with examples and operational guidance for offshore accounting teams.</p>
+        <div class="featured-meta">
+          <span><i class="fa-solid fa-user"></i> Priya Subramanian, CPA</span>
+          <span><i class="fa-solid fa-calendar"></i> May 12, 2026</span>
+          <span><i class="fa-solid fa-clock"></i> 6 min read</span>
+        </div>
+        <div style="margin-top:24px"><a href="#" class="btn btn-primary btn-sm">Read full article <i class="fa-solid fa-arrow-right"></i></a></div>
+      </div>
+    </article>
+
+    <div class="filters reveal">
+      <button class="filter-chip active" onclick="filterBlog('all',this)">All</button>
+      <button class="filter-chip" onclick="filterBlog('accounting',this)">Accounting</button>
+      <button class="filter-chip" onclick="filterBlog('recruitment',this)">Recruitment</button>
+      <button class="filter-chip" onclick="filterBlog('careers',this)">Careers</button>
+      <button class="filter-chip" onclick="filterBlog('education',this)">Education</button>
+      <button class="filter-chip" onclick="filterBlog('industry',this)">Industry</button>
+    </div>
+
+    <div class="blog-grid" id="blogGrid">
+      <a href="#" class="blog-card reveal" data-cat="recruitment">
+        <div class="blog-img" style="background:linear-gradient(135deg,#2A1F44,#8B6BC4)"><i class="fa-solid fa-people-arrows"></i></div>
+        <div class="blog-body"><span class="blog-cat">Recruitment</span><h4>The 2026 finance hiring playbook: 7 trends every CFO should know</h4><p>What our recruiters are seeing across the US, UK and India — and how to win the war for finance talent.</p><div class="blog-meta"><span>May 03, 2026 · 8 min</span><span>Read more →</span></div></div>
+      </a>
+      <a href="#" class="blog-card reveal delay-1" data-cat="careers">
+        <div class="blog-img" style="background:linear-gradient(135deg,#0B1437,#B388EB)"><i class="fa-solid fa-graduation-cap"></i></div>
+        <div class="blog-body"><span class="blog-cat">Careers</span><h4>Breaking into investment banking from a non-target college</h4><p>The roadmap our top placement students follow to land Analyst offers from non-elite backgrounds.</p><div class="blog-meta"><span>Apr 28, 2026 · 11 min</span><span>Read more →</span></div></div>
+      </a>
+      <a href="#" class="blog-card reveal delay-2" data-cat="accounting">
+        <div class="blog-img" style="background:linear-gradient(135deg,#1E4FBF,#4F8EFF)"><i class="fa-solid fa-file-invoice-dollar"></i></div>
+        <div class="blog-body"><span class="blog-cat">Accounting</span><h4>UK Making Tax Digital (MTD): your 2026 compliance checklist</h4><p>HMRC's MTD rollout is fully live. Here's a step-by-step checklist to ensure your books and software are ready.</p><div class="blog-meta"><span>Apr 22, 2026 · 7 min</span><span>Read more →</span></div></div>
+      </a>
+      <a href="#" class="blog-card reveal" data-cat="education">
+        <div class="blog-img" style="background:linear-gradient(135deg,#5D4A7A,#E8C97A)"><i class="fa-solid fa-magnifying-glass-dollar"></i></div>
+        <div class="blog-body"><span class="blog-cat">Education</span><h4>Why financial modeling is the highest-ROI skill of 2026</h4><p>Salaries for modeling-fluent finance grads are 40% higher than peers. Here's why — and how to learn it fast.</p><div class="blog-meta"><span>Apr 18, 2026 · 5 min</span><span>Read more →</span></div></div>
+      </a>
+      <a href="#" class="blog-card reveal delay-1" data-cat="industry">
+        <div class="blog-img" style="background:linear-gradient(135deg,#142454,#4F8EFF)"><i class="fa-solid fa-globe"></i></div>
+        <div class="blog-body"><span class="blog-cat">Industry</span><h4>The state of offshore accounting in 2026: data, trends & predictions</h4><p>Our annual industry report — 1,200+ firms surveyed. Where outsourcing is going, what's driving it, and how to position.</p><div class="blog-meta"><span>Apr 10, 2026 · 14 min</span><span>Read more →</span></div></div>
+      </a>
+      <a href="#" class="blog-card reveal delay-2" data-cat="careers">
+        <div class="blog-img" style="background:linear-gradient(135deg,#2A1F44,#B388EB)"><i class="fa-solid fa-user-tie"></i></div>
+        <div class="blog-body"><span class="blog-cat">Careers</span><h4>10 questions to ask in your next finance interview</h4><p>The questions that signal you've done your homework — and impress every hiring manager.</p><div class="blog-meta"><span>Apr 04, 2026 · 6 min</span><span>Read more →</span></div></div>
+      </a>
+      <a href="#" class="blog-card reveal" data-cat="accounting">
+        <div class="blog-img" style="background:linear-gradient(135deg,#0B1437,#8B6BC4)"><i class="fa-solid fa-clipboard-check"></i></div>
+        <div class="blog-body"><span class="blog-cat">Accounting</span><h4>Audit prep: 12 things to do before your auditor walks in</h4><p>Save your team weeks of audit drama with this proven checklist. Used internally by Big-4 audit managers.</p><div class="blog-meta"><span>Mar 28, 2026 · 9 min</span><span>Read more →</span></div></div>
+      </a>
+      <a href="#" class="blog-card reveal delay-1" data-cat="recruitment">
+        <div class="blog-img" style="background:linear-gradient(135deg,#1E4FBF,#B388EB)"><i class="fa-solid fa-handshake"></i></div>
+        <div class="blog-body"><span class="blog-cat">Recruitment</span><h4>How to retain your senior finance hires beyond year one</h4><p>The hidden levers of senior finance retention — beyond compensation. Data from 200+ placements.</p><div class="blog-meta"><span>Mar 21, 2026 · 8 min</span><span>Read more →</span></div></div>
+      </a>
+      <a href="#" class="blog-card reveal delay-2" data-cat="education">
+        <div class="blog-img" style="background:linear-gradient(135deg,#5D4A7A,#4F8EFF)"><i class="fa-solid fa-chart-pie"></i></div>
+        <div class="blog-body"><span class="blog-cat">Education</span><h4>From Excel to Python: when finance pros should learn to code</h4><p>The bar is rising. Here's a 90-day plan to add Python to your finance toolkit without quitting your day job.</p><div class="blog-meta"><span>Mar 14, 2026 · 10 min</span><span>Read more →</span></div></div>
+      </a>
+    </div>
+
+    <div class="nl-block reveal">
+      <span class="badge badge-gold"><span class="badge-dot"></span> Stay in the loop</span>
+      <h2 style="margin-top:18px">Get a weekly briefing in your <span class="serif gradient-warm">inbox.</span></h2>
+      <p>Our editors curate the best from the worlds of accounting, finance hiring and career strategy. Every Monday morning. No spam.</p>
+      <form class="nl-form" onsubmit="event.preventDefault();this.reset();toast('Subscribed! See you Monday.')">
+        <input type="email" placeholder="your@email.com" required/>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div id="footer-mount"></div>
+<div id="fab-mount"></div>
+<script src="script.js"></script>
+<script>
+  function filterBlog(cat, btn){
+    document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('#blogGrid .blog-card').forEach(b => {
+      b.style.display = (cat === 'all' || b.dataset.cat === cat) ? 'flex' : 'none';
+    });
+  }
+</script>
+</body>
+</html>

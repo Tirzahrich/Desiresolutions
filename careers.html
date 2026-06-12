@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Careers — DSCS | Join Our Team & Browse Open Roles</title>
+<meta name="description" content="Browse open finance, accounting and IB roles from DSCS and our hiring partners. Upload your resume and let us find your next role.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .filters{
+    display:flex;flex-wrap:wrap;gap:10px;
+    padding:18px;border-radius:var(--r-md);
+    background:var(--glass);border:1px solid var(--glass-border);
+    margin-bottom:30px;
+  }
+  .filter-chip{
+    padding:8px 16px;background:transparent;
+    border:1px solid var(--line-2);border-radius:var(--r-full);
+    color:var(--text-2);font-size:.84rem;font-weight:600;cursor:pointer;
+    transition:all .25s var(--ease);
+  }
+  .filter-chip:hover{background:var(--glass-2);color:#fff}
+  .filter-chip.active{background:var(--grad-brand);color:#fff;border-color:transparent}
+  .perks-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .perk{
+    padding:32px;background:var(--glass);
+    backdrop-filter:blur(14px);border:1px solid var(--glass-border);
+    border-radius:var(--r-lg);transition:all .35s var(--ease);
+  }
+  .perk:hover{transform:translateY(-5px);border-color:var(--line-3)}
+  .perk i{font-size:1.8rem;color:var(--lavender);margin-bottom:18px}
+  .perk h4{margin-bottom:10px}
+  .resume-block{
+    padding:50px;background:var(--glass);
+    backdrop-filter:blur(20px);border:1px solid var(--glass-border);
+    border-radius:var(--r-xl);text-align:center;
+  }
+  .resume-block .ico{
+    width:80px;height:80px;border-radius:20px;
+    background:var(--grad-brand);
+    display:grid;place-items:center;color:#fff;font-size:2rem;
+    margin:0 auto 24px;box-shadow:0 16px 40px rgba(179,136,235,.4);
+  }
+  @media(max-width:980px){.perks-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-page="careers">
+
+<div id="nav-mount"></div>
+
+<section class="page-hero">
+  <div class="hero-bg"><div class="hero-orb o1"></div><div class="hero-orb o2"></div></div>
+  <div class="container page-hero-inner">
+    <nav class="breadcrumb"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right"></i> <span>Careers</span></nav>
+    <span class="badge badge-brand"><span class="badge-dot"></span> Build your career with us</span>
+    <h1 class="display">Find your next<br/><span class="gradient-text">finance opportunity.</span></h1>
+    <p class="lead">Curated openings from DSCS and our hiring partners — accounting, IB, FP&A and finance leadership across India, US, UK and AUS.</p>
+    <div class="hero-cta" style="margin-bottom:0">
+      <a href="#openings" class="btn btn-primary"><i class="fa-solid fa-briefcase"></i> View Openings</a>
+      <a href="#resume" class="btn btn-ghost">Upload Resume <i class="fa-solid fa-upload"></i></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="openings">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="badge badge-blue"><span class="badge-dot"></span> Open Positions</span>
+      <h2>Live opportunities <span class="gradient-text">right now.</span></h2>
+      <p class="lead">Filter by location, function or seniority — then apply in one click.</p>
+    </div>
+
+    <div class="filters reveal">
+      <button class="filter-chip active" onclick="filterJobs('all',this)">All</button>
+      <button class="filter-chip" onclick="filterJobs('accounting',this)">Accounting</button>
+      <button class="filter-chip" onclick="filterJobs('ib',this)">Investment Banking</button>
+      <button class="filter-chip" onclick="filterJobs('fpa',this)">FP&A</button>
+      <button class="filter-chip" onclick="filterJobs('tax',this)">Tax</button>
+      <button class="filter-chip" onclick="filterJobs('audit',this)">Audit</button>
+      <button class="filter-chip" onclick="filterJobs('remote',this)">Remote</button>
+    </div>
+
+    <div class="jobs-grid" id="jobsGrid">
+      <div class="job reveal" data-tags="ib"><div class="job-logo">IB</div><div class="job-info"><h4>Investment Banking Analyst</h4><p>Boutique M&A firm · Mumbai</p><div class="job-tags"><span class="job-tag">Full-time</span><span class="job-tag">0-2 yrs</span><span class="job-tag salary">₹12–18 LPA</span></div></div><a href="#apply" class="btn btn-outline btn-sm">Apply</a></div>
+      <div class="job reveal" data-tags="tax remote"><div class="job-logo" style="background:linear-gradient(135deg,#4F8EFF,#8B6BC4)">US</div><div class="job-info"><h4>US Tax Senior Associate</h4><p>US CPA firm · Remote · Chennai</p><div class="job-tags"><span class="job-tag">Full-time</span><span class="job-tag">3-5 yrs</span><span class="job-tag salary">₹9–14 LPA</span></div></div><a href="#apply" class="btn btn-outline btn-sm">Apply</a></div>
+      <div class="job reveal" data-tags="fpa"><div class="job-logo" style="background:linear-gradient(135deg,#B388EB,#E8C97A)">FP</div><div class="job-info"><h4>FP&A Manager</h4><p>SaaS scale-up · Bengaluru</p><div class="job-tags"><span class="job-tag">Full-time</span><span class="job-tag">5-8 yrs</span><span class="job-tag salary">₹22–28 LPA</span></div></div><a href="#apply" class="btn btn-outline btn-sm">Apply</a></div>
+      <div class="job reveal" data-tags="audit remote"><div class="job-logo" style="background:linear-gradient(135deg,#142454,#4F8EFF)">UK</div><div class="job-info"><h4>UK Audit Senior</h4><p>Top-15 UK firm · Hybrid</p><div class="job-tags"><span class="job-tag">Permanent</span><span class="job-tag">ACCA</span><span class="job-tag salary">₹10–15 LPA</span></div></div><a href="#apply" class="btn btn-outline btn-sm">Apply</a></div>
+      <div class="job reveal" data-tags="accounting"><div class="job-logo" style="background:linear-gradient(135deg,#0B1437,#8B6BC4)">CA</div><div class="job-info"><h4>Senior Accountant</h4><p>Multi-entity SMB · Chennai</p><div class="job-tags"><span class="job-tag">Full-time</span><span class="job-tag">3-6 yrs</span><span class="job-tag salary">₹7–10 LPA</span></div></div><a href="#apply" class="btn btn-outline btn-sm">Apply</a></div>
+      <div class="job reveal" data-tags="ib"><div class="job-logo" style="background:linear-gradient(135deg,#5D4A7A,#B388EB)">IA</div><div class="job-info"><h4>IB Associate</h4><p>Mid-market IB firm · Mumbai</p><div class="job-tags"><span class="job-tag">Full-time</span><span class="job-tag">3-6 yrs</span><span class="job-tag salary">₹28–40 LPA</span></div></div><a href="#apply" class="btn btn-outline btn-sm">Apply</a></div>
+      <div class="job reveal" data-tags="accounting remote"><div class="job-logo" style="background:linear-gradient(135deg,#2A1F44,#4F8EFF)">AU</div><div class="job-info"><h4>AU Bookkeeper</h4><p>Australian CA firm · Remote</p><div class="job-tags"><span class="job-tag">Full-time</span><span class="job-tag">2-4 yrs</span><span class="job-tag salary">₹6–9 LPA</span></div></div><a href="#apply" class="btn btn-outline btn-sm">Apply</a></div>
+      <div class="job reveal" data-tags="fpa"><div class="job-logo" style="background:linear-gradient(135deg,#142454,#B388EB)">CT</div><div class="job-info"><h4>Financial Controller</h4><p>D2C brand · Bengaluru</p><div class="job-tags"><span class="job-tag">Full-time</span><span class="job-tag">8-12 yrs</span><span class="job-tag salary">₹35–45 LPA</span></div></div><a href="#apply" class="btn btn-outline btn-sm">Apply</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="resume">
+  <div class="container container-narrow">
+    <div class="resume-block reveal">
+      <div class="ico"><i class="fa-solid fa-file-arrow-up"></i></div>
+      <span class="badge badge-brand"><span class="badge-dot"></span> Don't see the right role?</span>
+      <h2 style="margin:20px 0 14px">Drop your resume. <span class="serif gradient-text">We'll come to you.</span></h2>
+      <p class="lead" style="margin:0 auto 32px">Upload your CV and we'll match you to upcoming openings — including roles not yet listed publicly.</p>
+
+      <form id="resumeForm" onsubmit="submitForm(event,'Resume received! Our team will reach out within 48 hours.')">
+        <div class="form-row">
+          <div class="form-group"><label>Full Name</label><input type="text" required placeholder="John Doe"/></div>
+          <div class="form-group"><label>Email</label><input type="email" required placeholder="you@email.com"/></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Phone / WhatsApp</label><input type="tel" placeholder="+91 00000 00000"/></div>
+          <div class="form-group"><label>Experience</label>
+            <select required>
+              <option value="">Select…</option>
+              <option>Fresher (0-1 yrs)</option><option>1-3 yrs</option><option>3-5 yrs</option><option>5-8 yrs</option><option>8-12 yrs</option><option>12+ yrs</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group"><label>Function of Interest</label>
+          <select required>
+            <option value="">Select function…</option>
+            <option>Accounting / Audit</option><option>Investment Banking</option><option>FP&A</option><option>Tax</option><option>Treasury</option><option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Upload Resume (PDF / DOCX, max 5MB)</label>
+          <label class="file-drop" for="resumeFile">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+            <p id="fileName">Click to upload or drag your file here</p>
+            <small>PDF, DOC, DOCX up to 5MB</small>
+            <input type="file" id="resumeFile" accept=".pdf,.doc,.docx" onchange="document.getElementById('fileName').textContent=this.files[0].name"/>
+          </label>
+        </div>
+        <div class="form-group"><label>Anything else we should know? (Optional)</label><textarea placeholder="LinkedIn URL, preferred location, notice period..." style="min-height:80px"></textarea></div>
+        <button type="submit" class="btn btn-primary form-submit">Submit Resume <i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="badge badge-gold"><span class="badge-dot"></span> Work at DSCS</span>
+      <h2>Why join the <span class="gradient-warm">DSCS team.</span></h2>
+      <p class="lead">We're hiring across accounting, recruitment and education. Here's what makes us different.</p>
+    </div>
+    <div class="perks-grid">
+      <div class="perk reveal"><i class="fa-solid fa-rocket"></i><h4>Career Acceleration</h4><p>Fast-track growth, sponsored CPA/ACCA/CFA prep, and exposure to international clients from day one.</p></div>
+      <div class="perk reveal delay-1"><i class="fa-solid fa-house-laptop"></i><h4>Hybrid by Default</h4><p>Work from home 2-3 days a week. Our offices are designed for collaboration, not attendance.</p></div>
+      <div class="perk reveal delay-2"><i class="fa-solid fa-graduation-cap"></i><h4>Learning Budget</h4><p>₹40,000/year for any course, certification, book or conference. Build your career, on us.</p></div>
+      <div class="perk reveal"><i class="fa-solid fa-stethoscope"></i><h4>Health & Wellness</h4><p>Family health insurance, mental health support and ₹15,000/year wellness reimbursement.</p></div>
+      <div class="perk reveal delay-1"><i class="fa-solid fa-umbrella-beach"></i><h4>Generous Leave</h4><p>24 days paid leave plus all public holidays. Take the time you need — and we mean it.</p></div>
+      <div class="perk reveal delay-2"><i class="fa-solid fa-trophy"></i><h4>Performance Bonus</h4><p>Quarterly performance bonuses on top of competitive base salary. Excellence is rewarded.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="cta-band reveal">
+    <div class="cta-band-inner">
+      <span class="badge badge-gold" style="margin-bottom:18px"><span class="badge-dot"></span> Hiring at DSCS</span>
+      <h2>Want to work <span class="serif gradient-warm">with us?</span></h2>
+      <p class="lead" style="margin-inline:auto">We're always looking for finance professionals, recruiters and educators who share our standards. Drop your CV — we'll be in touch.</p>
+      <div class="hero-cta" style="margin-bottom:0;margin-top:32px"><a href="#resume" class="btn btn-gold btn-lg"><i class="fa-solid fa-upload"></i> Upload Your Resume</a></div>
+    </div>
+  </div>
+</div>
+
+<div id="footer-mount"></div>
+<div id="fab-mount"></div>
+<script src="script.js"></script>
+<script>
+  function filterJobs(tag, btn){
+    document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('#jobsGrid .job').forEach(j => {
+      const tags = (j.dataset.tags || '').split(' ');
+      j.style.display = (tag === 'all' || tags.includes(tag)) ? 'flex' : 'none';
+    });
+  }
+</script>
+</body>
+</html>
